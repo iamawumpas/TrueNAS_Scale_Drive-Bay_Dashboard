@@ -11,6 +11,7 @@ body {
     padding: calc(10px * var(--dashboard-scene-scale, 1));
     font-family: var(--font-default, "Calibri", "Candara", "Segoe UI", Optima, Arial, sans-serif);
     container-type: inline-size;
+    padding-bottom: 10px!Important;  /* the 10px gap at the bottom */
 }
 
 #dashboard-wrapper {
